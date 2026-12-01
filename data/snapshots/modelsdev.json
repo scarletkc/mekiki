@@ -1,7 +1,7 @@
 {
   "source": "modelsdev",
-  "fetched_at": "2026-11-25T06:52:29.129Z",
-  "total": 10194,
+  "fetched_at": "2026-12-01T14:05:58.812Z",
+  "total": 9666,
   "frontier": {},
   "models": {
     "alibaba/qwen3.8-max": {
@@ -600,6 +600,25 @@
           "text",
           "image",
           "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    },
+    "stepfun/step-5-preview": {
+      "name": "Step 5 Preview",
+      "input": 1.04613,
+      "output": 2.98895,
+      "cache_read": 0.10461,
+      "context": 1000000,
+      "release_date": "2026-09-16",
+      "open_weights": true,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"

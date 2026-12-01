@@ -1,6 +1,6 @@
 {
   "source": "arena",
-  "fetched_at": "2026-11-25T06:52:29.145Z",
+  "fetched_at": "2026-12-01T14:05:58.840Z",
   "total": 427,
   "frontier": {
     "arena_text": 1538.87,
@@ -269,6 +269,18 @@
       "arena_text": null,
       "arena_webdev": 1752.14,
       "arena_agent": 0.073,
+      "published": "2026-11-23"
+    },
+    "Step 5 Preview": {
+      "arena_text": 1443.8,
+      "arena_webdev": null,
+      "arena_agent": -0.0515,
+      "published": "2026-11-22"
+    },
+    "Step 5 Preview (High)": {
+      "arena_text": null,
+      "arena_webdev": 1570.2,
+      "arena_agent": null,
       "published": "2026-11-23"
     }
   }

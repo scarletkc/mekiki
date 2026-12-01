@@ -1,6 +1,6 @@
 {
   "source": "livebench",
-  "fetched_at": "2026-11-25T06:52:29.148Z",
+  "fetched_at": "2026-12-01T14:05:58.844Z",
   "total": 41,
   "edition": "2026-11-06",
   "frontier": {
@@ -96,6 +96,9 @@
     },
     "qwen4-max": {
       "livebench": 83.57
+    },
+    "step-5-preview": {
+      "livebench": 64.33
     }
   }
 }

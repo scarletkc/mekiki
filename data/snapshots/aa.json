@@ -1,7 +1,7 @@
 {
   "source": "aa",
-  "fetched_at": "2026-11-27T06:35:07.075Z",
-  "total": 767,
+  "fetched_at": "2026-12-01T14:05:58.818Z",
+  "total": 771,
   "frontier": {
     "aa_intelligence": 64.8
   },
@@ -190,6 +190,11 @@
       "name": "Qwen4 Max",
       "aa_intelligence": 42.8,
       "index_cost_usd": 2394.31
+    },
+    "step-5-preview": {
+      "name": "Step 5 Preview",
+      "aa_intelligence": 28.5,
+      "index_cost_usd": 2624.41
     }
   }
 }

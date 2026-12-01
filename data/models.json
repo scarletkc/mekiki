@@ -378,6 +378,19 @@
       }
     },
     {
+      "id": "stepfun/step-5-preview",
+      "name": "Step 5 Preview",
+      "vendor": "StepFun",
+      "sources": {
+        "modelsdev": "stepfun/step-5-preview",
+        "aa": "step-5-preview",
+        "arena_text": "Step 5 Preview",
+        "arena_webdev": "Step 5 Preview (High)",
+        "arena_agent": "Step 5 Preview",
+        "livebench": "step-5-preview"
+      }
+    },
+    {
       "id": "xai/grok-4.6",
       "name": "Grok 4.6",
       "vendor": "xAI",
