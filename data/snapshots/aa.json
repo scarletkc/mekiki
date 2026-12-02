@@ -1,134 +1,134 @@
 {
   "source": "aa",
-  "fetched_at": "2026-12-01T14:05:58.818Z",
-  "total": 771,
+  "fetched_at": "2026-12-02T19:57:08.644Z",
+  "total": 772,
   "frontier": {
-    "aa_intelligence": 64.8
+    "aa_intelligence": 65
   },
   "models": {
     "claude-fable-5-1": {
       "name": "Claude Fable 5.1 (Max, Default Fallback)",
-      "aa_intelligence": 49.3,
+      "aa_intelligence": 49,
       "index_cost_usd": 13326.78
     },
     "claude-fable-5-2": {
       "name": "Claude Fable 5.2 (Max, Default Fallback)",
-      "aa_intelligence": 64.8,
+      "aa_intelligence": 65,
       "index_cost_usd": 22191.42
     },
     "claude-haiku-5-5": {
       "name": "Claude Haiku 5.5 (Max)",
-      "aa_intelligence": 36.5,
+      "aa_intelligence": 37,
       "index_cost_usd": 339.47
     },
     "claude-opus-5": {
       "name": "Claude Opus 5 (Max)",
-      "aa_intelligence": 44.2,
+      "aa_intelligence": 44,
       "index_cost_usd": 9009.82
     },
     "claude-opus-5-5": {
       "name": "Claude Opus 5.5 (Max, Default Fallback)",
-      "aa_intelligence": 59.1,
+      "aa_intelligence": 59,
       "index_cost_usd": 8909.67
     },
     "claude-sonnet-5-5": {
       "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
-      "aa_intelligence": 54.7,
+      "aa_intelligence": 55,
       "index_cost_usd": 7980.63
     },
     "deepseek-v4-1-flash-1017": {
       "name": "DeepSeek V4.1 Flash 1017 (Max)",
-      "aa_intelligence": 32.4,
+      "aa_intelligence": 32,
       "index_cost_usd": 520.63
     },
     "deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro 0813 (Max)",
-      "aa_intelligence": 23.1,
+      "aa_intelligence": 23,
       "index_cost_usd": 1401.88
     },
     "gemini-3-5-flash-lite": {
       "name": "Gemini 3.5 Flash-Lite",
-      "aa_intelligence": 11.7,
+      "aa_intelligence": 12,
       "index_cost_usd": 653.82
     },
     "gemini-3-8-flash": {
       "name": "Gemini 3.8 Flash (High)",
-      "aa_intelligence": 30.7,
+      "aa_intelligence": 31,
       "index_cost_usd": 2389.73
     },
     "gemini-4-argon": {
       "name": "Gemini 4 Argon (High)",
-      "aa_intelligence": 50.5,
+      "aa_intelligence": 51,
       "index_cost_usd": 5686.6
     },
     "gemini-4-carbon": {
       "name": "Gemini 4 Carbon (High)",
-      "aa_intelligence": 60.1,
+      "aa_intelligence": 60,
       "index_cost_usd": 8239.69
     },
     "gemini-4-hydrogen": {
       "name": "Gemini 4 Hydrogen (Xhigh)",
-      "aa_intelligence": 54.1,
+      "aa_intelligence": 54,
       "index_cost_usd": 4085.72
     },
     "gemini-4-neon": {
       "name": "Gemini 4 Neon (Xhigh)",
-      "aa_intelligence": 61.5,
+      "aa_intelligence": 62,
       "index_cost_usd": 7787.91
     },
     "glm-5-3": {
       "name": "GLM-5.3 (Max)",
-      "aa_intelligence": 31.6,
+      "aa_intelligence": 32,
       "index_cost_usd": 3495.62
     },
     "glm-5-3-flash": {
       "name": "GLM-5.3-Flash (Max)",
-      "aa_intelligence": 27.7,
+      "aa_intelligence": 28,
       "index_cost_usd": 377.94
     },
     "gpt-5-6-luna": {
       "name": "GPT-5.6 Luna (Max)",
-      "aa_intelligence": 23.8,
+      "aa_intelligence": 24,
       "index_cost_usd": 334.35
     },
     "gpt-5-6-terra": {
       "name": "GPT-5.6 Terra (Max)",
-      "aa_intelligence": 32.2,
+      "aa_intelligence": 32,
       "index_cost_usd": 3250.14
     },
     "gpt-6-1-sol": {
       "name": "GPT-6.1 Sol (Max)",
-      "aa_intelligence": 54.7,
+      "aa_intelligence": 55,
       "index_cost_usd": 1123.97
     },
     "gpt-6-1-terra": {
       "name": "GPT-6.1 Terra (Max)",
-      "aa_intelligence": 51.4,
+      "aa_intelligence": 51,
       "index_cost_usd": 972.34
     },
     "gpt-6-2-astra": {
       "name": "GPT-6.2 Astra (Max)",
-      "aa_intelligence": 62.2,
+      "aa_intelligence": 62,
       "index_cost_usd": 4530.46
     },
     "gpt-6-2-sol": {
       "name": "GPT-6.2 Sol (Max)",
-      "aa_intelligence": 57.3,
+      "aa_intelligence": 57,
       "index_cost_usd": 1108.28
     },
     "gpt-6-astra": {
       "name": "GPT-6 Astra (Max)",
-      "aa_intelligence": 56.9,
+      "aa_intelligence": 57,
       "index_cost_usd": 5661.18
     },
     "gpt-6-luna": {
       "name": "GPT-6 Luna (Max)",
-      "aa_intelligence": 27.9,
+      "aa_intelligence": 28,
       "index_cost_usd": 136.06
     },
     "gpt-6-sol": {
       "name": "GPT-6 Sol (Max)",
-      "aa_intelligence": 44.1,
+      "aa_intelligence": 44,
       "index_cost_usd": 1930.4
     },
     "grok-4-6-xhigh": {
@@ -138,27 +138,27 @@
     },
     "grok-4-7": {
       "name": "Grok 4.7 (Xhigh)",
-      "aa_intelligence": 35.4,
+      "aa_intelligence": 35,
       "index_cost_usd": 5905.5
     },
     "kimi-k3-1-pro": {
       "name": "Kimi K3.1 Pro",
-      "aa_intelligence": 46.6,
+      "aa_intelligence": 47,
       "index_cost_usd": 3152.8
     },
     "kimi-k3-low": {
       "name": "Kimi K3 (Low)",
-      "aa_intelligence": 17.4,
+      "aa_intelligence": 17,
       "index_cost_usd": 1763.52
     },
     "mimo-v2-6-flash": {
       "name": "MiMo-V2.6-Flash",
-      "aa_intelligence": 26.8,
+      "aa_intelligence": 27,
       "index_cost_usd": 106.14
     },
     "mimo-v2-6-pro": {
       "name": "MiMo-V2.6-Pro",
-      "aa_intelligence": 29.9,
+      "aa_intelligence": 30,
       "index_cost_usd": 220.73
     },
     "minimax-m3": {
@@ -168,32 +168,32 @@
     },
     "minimax-m3-1-flash": {
       "name": "MiniMax-M3.1-Flash",
-      "aa_intelligence": 29.1,
+      "aa_intelligence": 29,
       "index_cost_usd": 358.99
     },
     "mistral-large-4": {
       "name": "Mistral Large 4 (High)",
-      "aa_intelligence": 26.1,
+      "aa_intelligence": 26,
       "index_cost_usd": 1359.61
     },
     "muse-spark-1-3": {
       "name": "Muse Spark 1.3 (Max)",
-      "aa_intelligence": 36.6,
+      "aa_intelligence": 37,
       "index_cost_usd": 1905.84
     },
     "qwen3-8-max": {
       "name": "Qwen3.8 Max (0902)",
-      "aa_intelligence": 33.7,
+      "aa_intelligence": 34,
       "index_cost_usd": 6357.86
     },
     "qwen4-max": {
       "name": "Qwen4 Max",
-      "aa_intelligence": 42.8,
+      "aa_intelligence": 43,
       "index_cost_usd": 2394.31
     },
     "step-5-preview": {
       "name": "Step 5 Preview",
-      "aa_intelligence": 28.5,
+      "aa_intelligence": 29,
       "index_cost_usd": 2624.41
     }
   }
