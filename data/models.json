@@ -172,7 +172,7 @@
         "aa": "gemini-4-hydrogen",
         "arena_text": "Gemini 4 Hydrogen (High)",
         "arena_webdev": "Gemini 4 Hydrogen (xHigh)",
-        "arena_agent": "Gemini 4 Hydrogen (High)",
+        "arena_agent": "Gemini 4 Hydrogen (xHigh)",
         "livebench": "gemini-4-hydrogen"
       }
     },
@@ -185,7 +185,7 @@
         "aa": "gemini-4-neon",
         "arena_text": "Gemini 4 Neon (High)",
         "arena_webdev": "Gemini 4 Neon (xHigh)",
-        "arena_agent": "Gemini 4 Neon (High)",
+        "arena_agent": "Gemini 4 Neon (xHigh)",
         "livebench": "gemini-4-neon"
       }
     },

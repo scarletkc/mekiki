@@ -1,13 +1,13 @@
 {
   "source": "livebench",
-  "fetched_at": "2026-12-02T19:57:08.666Z",
-  "total": 42,
+  "fetched_at": "2026-12-03T23:36:39.508Z",
+  "total": 43,
   "edition": "2026-11-06",
   "frontier": {
     "livebench": 88.59
   },
   "floor": {
-    "livebench": 68.76
+    "livebench": 69.54
   },
   "models": {
     "claude-fable-5.1": {
