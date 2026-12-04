@@ -1,7 +1,7 @@
 {
   "source": "modelsdev",
-  "fetched_at": "2026-12-02T19:57:08.640Z",
-  "total": 9813,
+  "fetched_at": "2026-12-04T12:51:05.503Z",
+  "total": 9842,
   "frontier": {},
   "models": {
     "alibaba/qwen3.8-max": {
@@ -728,6 +728,26 @@
       "context": 1000000,
       "release_date": "2026-08-26",
       "open_weights": true,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    },
+    "zai/glm-5.4": {
+      "name": "GLM-5.4",
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26,
+      "context": 1000000,
+      "release_date": "2026-11-23",
+      "open_weights": false,
       "modalities": {
         "input": [
           "text",

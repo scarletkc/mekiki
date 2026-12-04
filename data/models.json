@@ -110,7 +110,8 @@
         "modelsdev": "deepseek/deepseek-v4-pro",
         "aa": "deepseek-v4-pro",
         "arena_text": "DeepSeek-V4-Pro (High, 20260813)",
-        "arena_webdev": "DeepSeek-V4-Pro (High, 20260813)"
+        "arena_webdev": "DeepSeek-V4-Pro (High, 20260813)",
+        "arena_agent": "DeepSeek-V4-Pro (High, 20260813)"
       }
     },
     {
@@ -272,7 +273,8 @@
       "sources": {
         "modelsdev": "openai/gpt-5.6-luna",
         "aa": "gpt-5-6-luna",
-        "arena_text": "GPT-5.6 Luna (xHigh)"
+        "arena_text": "GPT-5.6 Luna (xHigh)",
+        "arena_agent": "GPT-5.6 Luna (xHigh)"
       }
     },
     {
@@ -464,6 +466,18 @@
         "arena_webdev": "GLM-5.3-Flash",
         "arena_agent": "GLM-5.3-Flash",
         "livebench": "glm-5.3-flash"
+      }
+    },
+    {
+      "id": "zai/glm-5.4",
+      "name": "GLM-5.4",
+      "vendor": "Z.AI",
+      "sources": {
+        "modelsdev": "zai/glm-5.4",
+        "aa": "glm-5-4",
+        "arena_webdev": "GLM-5.4 (Max)",
+        "arena_agent": "GLM-5.4 (Max)",
+        "livebench": "glm-5.4"
       }
     }
   ]

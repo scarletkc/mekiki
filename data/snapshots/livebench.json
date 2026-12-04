@@ -1,13 +1,13 @@
 {
   "source": "livebench",
-  "fetched_at": "2026-12-03T23:36:39.508Z",
-  "total": 43,
+  "fetched_at": "2026-12-04T12:51:05.626Z",
+  "total": 45,
   "edition": "2026-11-06",
   "frontier": {
     "livebench": 88.59
   },
   "floor": {
-    "livebench": 69.54
+    "livebench": 69.98
   },
   "models": {
     "claude-fable-5.1": {
@@ -45,6 +45,9 @@
     },
     "glm-5.3-flash": {
       "livebench": 72.41
+    },
+    "glm-5.4": {
+      "livebench": 76.22
     },
     "gpt-5.6-terra": {
       "livebench": 77.5
