@@ -1,7 +1,7 @@
 {
   "source": "modelsdev",
-  "fetched_at": "2026-12-04T12:51:05.503Z",
-  "total": 9842,
+  "fetched_at": "2026-12-05T05:54:06.392Z",
+  "total": 9879,
   "frontier": {},
   "models": {
     "alibaba/qwen3.8-max": {
@@ -18,6 +18,25 @@
           "image",
           "video",
           "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B-A3B",
+      "input": 0.06,
+      "output": 0.36,
+      "cache_read": 0.003,
+      "context": 1000000,
+      "release_date": "2026-12-04",
+      "open_weights": true,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -372,6 +391,24 @@
           "text",
           "image",
           "video"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    },
+    "minimax/MiniMax-M4": {
+      "name": "MiniMax-M4",
+      "input": 0.8,
+      "output": 3.1,
+      "cache_read": 0.05,
+      "context": 1000000,
+      "release_date": "2026-12-03",
+      "open_weights": false,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
         ],
         "output": [
           "text"

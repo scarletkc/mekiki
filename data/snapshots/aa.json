@@ -1,7 +1,7 @@
 {
   "source": "aa",
-  "fetched_at": "2026-12-04T12:51:05.553Z",
-  "total": 776,
+  "fetched_at": "2026-12-05T05:54:06.395Z",
+  "total": 777,
   "frontier": {
     "aa_intelligence": 65
   },
@@ -176,6 +176,11 @@
       "aa_intelligence": 29,
       "index_cost_usd": 358.99
     },
+    "minimax-m4": {
+      "name": "MiniMax-M4",
+      "aa_intelligence": 47,
+      "index_cost_usd": 1271.94
+    },
     "mistral-large-4": {
       "name": "Mistral Large 4 (High)",
       "aa_intelligence": 26,
@@ -190,6 +195,11 @@
       "name": "Qwen3.8 Max (0902)",
       "aa_intelligence": 34,
       "index_cost_usd": 6357.86
+    },
+    "qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B (Xhigh)",
+      "aa_intelligence": 25,
+      "index_cost_usd": 356.09
     },
     "qwen4-max": {
       "name": "Qwen4 Max",

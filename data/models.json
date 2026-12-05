@@ -14,6 +14,18 @@
       }
     },
     {
+      "id": "alibaba/qwen4-35b-a3b",
+      "name": "Qwen4 35B-A3B",
+      "vendor": "Alibaba",
+      "sources": {
+        "modelsdev": "alibaba/qwen4-35b-a3b",
+        "aa": "qwen4-35b-a3b",
+        "arena_webdev": "Qwen4-35B-A3B",
+        "arena_agent": "Qwen4-35B-A3B",
+        "livebench": "qwen4-35b-a3b"
+      }
+    },
+    {
       "id": "alibaba/qwen4-max",
       "name": "Qwen4 Max",
       "vendor": "Alibaba",
@@ -225,6 +237,17 @@
         "arena_webdev": "MiniMax-M3.1-Flash",
         "arena_agent": "MiniMax-M3.1-Flash",
         "livebench": "minimax-m3.1-flash"
+      }
+    },
+    {
+      "id": "minimax/MiniMax-M4",
+      "name": "MiniMax-M4",
+      "vendor": "MiniMax",
+      "sources": {
+        "modelsdev": "minimax/MiniMax-M4",
+        "aa": "minimax-m4",
+        "arena_agent": "MiniMax-M4",
+        "livebench": "minimax-m4"
       }
     },
     {
