@@ -1,7 +1,7 @@
 {
   "source": "aa",
-  "fetched_at": "2026-12-05T05:54:06.395Z",
-  "total": 777,
+  "fetched_at": "2026-12-08T09:42:38.196Z",
+  "total": 780,
   "frontier": {
     "aa_intelligence": 65
   },
@@ -177,7 +177,7 @@
       "index_cost_usd": 358.99
     },
     "minimax-m4": {
-      "name": "MiniMax-M4",
+      "name": "MiniMax-M4 (Max)",
       "aa_intelligence": 47,
       "index_cost_usd": 1271.94
     },

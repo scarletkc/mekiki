@@ -1,7 +1,7 @@
 {
   "source": "modelsdev",
-  "fetched_at": "2026-12-05T05:54:06.392Z",
-  "total": 9879,
+  "fetched_at": "2026-12-08T09:42:38.190Z",
+  "total": 10012,
   "frontier": {},
   "models": {
     "alibaba/qwen3.8-max": {
@@ -45,9 +45,9 @@
     },
     "alibaba/qwen4-max": {
       "name": "Qwen4 Max",
-      "input": 1.5,
-      "output": 4.5,
-      "cache_read": 0.075,
+      "input": 1.413,
+      "output": 4.24,
+      "cache_read": 0.071,
       "context": 1000000,
       "release_date": "2026-11-16",
       "open_weights": false,
