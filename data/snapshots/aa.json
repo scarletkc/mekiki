@@ -1,7 +1,7 @@
 {
   "source": "aa",
-  "fetched_at": "2026-12-08T09:42:38.196Z",
-  "total": 780,
+  "fetched_at": "2026-12-09T09:28:54.714Z",
+  "total": 783,
   "frontier": {
     "aa_intelligence": 65
   },
@@ -185,6 +185,11 @@
       "name": "Mistral Large 4 (High)",
       "aa_intelligence": 26,
       "index_cost_usd": 1359.61
+    },
+    "muse-ember-1-1": {
+      "name": "Muse Ember 1.1 (Max)",
+      "aa_intelligence": 41,
+      "index_cost_usd": 73.72
     },
     "muse-spark-1-3": {
       "name": "Muse Spark 1.3 (Max)",
