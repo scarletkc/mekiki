@@ -1,28 +1,28 @@
 {
   "source": "arena",
-  "fetched_at": "2026-12-09T09:28:54.734Z",
+  "fetched_at": "2026-12-10T12:50:25.200Z",
   "total": 427,
   "frontier": {
     "arena_text": 1538.87,
     "arena_webdev": 1817.23,
-    "arena_agent": 0.3317
+    "arena_agent": 0.3299
   },
   "floor": {
     "arena_text": 1262.16,
     "arena_webdev": 1398.54,
-    "arena_agent": -0.0547
+    "arena_agent": -0.053
   },
   "models": {
     "Claude Fable 5.1 (Max)": {
       "arena_text": 1511.77,
       "arena_webdev": 1741.36,
-      "arena_agent": 0.1727,
+      "arena_agent": 0.1728,
       "published": "2026-11-22"
     },
     "Claude Fable 5.2 (Max)": {
       "arena_text": 1477.22,
       "arena_webdev": null,
-      "arena_agent": 0.3317,
+      "arena_agent": 0.3299,
       "published": "2026-11-22"
     },
     "Claude Fable 5.2 (xHigh)": {
@@ -34,13 +34,13 @@
     "Claude Haiku 5.5 (High)": {
       "arena_text": 1397.83,
       "arena_webdev": 1593.19,
-      "arena_agent": 0.0021,
+      "arena_agent": 0.001,
       "published": "2026-11-22"
     },
     "Claude Opus 5 (Max)": {
       "arena_text": 1506.18,
       "arena_webdev": 1691.74,
-      "arena_agent": 0.0781,
+      "arena_agent": 0.0816,
       "published": "2026-11-22"
     },
     "Claude Opus 5.5 (High)": {
@@ -52,14 +52,14 @@
     "Claude Opus 5.5 (Max)": {
       "arena_text": null,
       "arena_webdev": 1817.02,
-      "arena_agent": 0.2585,
+      "arena_agent": 0.2558,
       "published": "2026-12-08"
     },
     "Claude Sonnet 5.5 (Max)": {
       "arena_text": null,
       "arena_webdev": null,
-      "arena_agent": 0.1888,
-      "published": "2026-12-08"
+      "arena_agent": 0.1846,
+      "published": "2026-12-09"
     },
     "Claude Sonnet 5.5 (xHigh)": {
       "arena_text": 1469.36,
@@ -70,13 +70,13 @@
     "DeepSeek-V4-Pro (High, 20260813)": {
       "arena_text": 1444.56,
       "arena_webdev": 1581.51,
-      "arena_agent": -0.0255,
+      "arena_agent": -0.0249,
       "published": "2026-11-22"
     },
     "DeepSeek-V4.1-Flash-20261017 (Max)": {
       "arena_text": null,
       "arena_webdev": 1658.67,
-      "arena_agent": 0.0003,
+      "arena_agent": -0.0029,
       "published": "2026-12-08"
     },
     "Gemini 3.5 Flash-Lite": {
@@ -88,19 +88,19 @@
     "Gemini 3.8 Flash (High)": {
       "arena_text": 1500.88,
       "arena_webdev": 1584.31,
-      "arena_agent": 0.0218,
+      "arena_agent": 0.0219,
       "published": "2026-11-22"
     },
     "Gemini 4 Argon (High)": {
       "arena_text": 1527.67,
       "arena_webdev": 1682.35,
-      "arena_agent": 0.1302,
+      "arena_agent": 0.1285,
       "published": "2026-11-22"
     },
     "Gemini 4 Carbon (High)": {
       "arena_text": 1538.87,
       "arena_webdev": 1758.06,
-      "arena_agent": 0.2058,
+      "arena_agent": 0.2096,
       "published": "2026-11-22"
     },
     "Gemini 4 Hydrogen (High)": {
@@ -112,7 +112,7 @@
     "Gemini 4 Hydrogen (xHigh)": {
       "arena_text": null,
       "arena_webdev": 1700.32,
-      "arena_agent": 0.1636,
+      "arena_agent": 0.1676,
       "published": "2026-12-08"
     },
     "Gemini 4 Neon (High)": {
@@ -124,79 +124,79 @@
     "Gemini 4 Neon (xHigh)": {
       "arena_text": null,
       "arena_webdev": 1758.86,
-      "arena_agent": 0.2143,
+      "arena_agent": 0.2084,
       "published": "2026-12-08"
     },
     "GLM-5.3 (Max)": {
       "arena_text": 1474.57,
       "arena_webdev": 1621.89,
-      "arena_agent": -0.007,
+      "arena_agent": -0.0092,
       "published": "2026-11-22"
     },
     "GLM-5.3-Flash": {
       "arena_text": 1471.74,
       "arena_webdev": 1612.41,
-      "arena_agent": -0.0556,
+      "arena_agent": -0.0514,
       "published": "2026-11-22"
     },
     "GLM-5.4 (Max)": {
       "arena_text": null,
       "arena_webdev": 1688.25,
-      "arena_agent": 0.0228,
+      "arena_agent": 0.003,
       "published": "2026-12-08"
     },
     "GPT-5.6 Luna (xHigh)": {
       "arena_text": 1430.86,
       "arena_webdev": null,
-      "arena_agent": -0.0507,
+      "arena_agent": null,
       "published": "2026-11-22"
     },
     "GPT-5.6 Terra (xHigh)": {
       "arena_text": 1448.92,
       "arena_webdev": null,
-      "arena_agent": -0.0369,
+      "arena_agent": -0.0342,
       "published": "2026-11-22"
     },
     "GPT-6 Astra (Max)": {
       "arena_text": 1441.09,
       "arena_webdev": 1764.41,
-      "arena_agent": 0.1767,
+      "arena_agent": 0.1711,
       "published": "2026-11-22"
     },
     "GPT-6 Luna (Max)": {
       "arena_text": 1390.58,
       "arena_webdev": 1578.05,
-      "arena_agent": -0.0005,
+      "arena_agent": -0.0011,
       "published": "2026-11-22"
     },
     "GPT-6 Sol (Max)": {
       "arena_text": 1397.93,
       "arena_webdev": 1673.58,
-      "arena_agent": 0.0794,
+      "arena_agent": 0.0784,
       "published": "2026-11-22"
     },
     "GPT-6.1 Sol (Max)": {
       "arena_text": 1445.73,
       "arena_webdev": 1747.17,
-      "arena_agent": 0.1371,
+      "arena_agent": 0.1356,
       "published": "2026-11-22"
     },
     "GPT-6.1 Terra (Max)": {
       "arena_text": 1426.02,
       "arena_webdev": 1690.15,
-      "arena_agent": 0.1308,
+      "arena_agent": 0.1339,
       "published": "2026-11-22"
     },
     "GPT-6.2 Astra (Max)": {
       "arena_text": 1413.33,
       "arena_webdev": 1769.34,
-      "arena_agent": 0.1274,
+      "arena_agent": 0.1308,
       "published": "2026-11-22"
     },
     "GPT-6.2 Sol (Max)": {
       "arena_text": 1413.66,
       "arena_webdev": 1752.86,
-      "arena_agent": 0.1086,
+      "arena_agent": 0.083,
       "published": "2026-11-22"
     },
     "Grok 4.6 (High)": {
@@ -208,97 +208,97 @@
     "Grok 4.6 (xHigh)": {
       "arena_text": null,
       "arena_webdev": null,
-      "arena_agent": 0.0003,
-      "published": "2026-12-08"
+      "arena_agent": 0.0021,
+      "published": "2026-12-09"
     },
     "Grok 4.7 (xHigh)": {
       "arena_text": 1400.55,
       "arena_webdev": 1639.74,
-      "arena_agent": 0.0143,
+      "arena_agent": 0.0191,
       "published": "2026-11-22"
     },
     "Kimi K3 (Max)": {
       "arena_text": 1474.78,
       "arena_webdev": 1659.77,
-      "arena_agent": -0.0033,
+      "arena_agent": -0.0024,
       "published": "2026-11-22"
     },
     "Kimi K3.1 Pro (Max)": {
       "arena_text": 1458.93,
       "arena_webdev": 1680.12,
-      "arena_agent": 0.0488,
+      "arena_agent": 0.0527,
       "published": "2026-11-22"
     },
     "MiMo-V2.6-Flash": {
       "arena_text": 1450.33,
       "arena_webdev": 1636.19,
-      "arena_agent": -0.0202,
+      "arena_agent": -0.0191,
       "published": "2026-11-22"
     },
     "MiMo-V2.6-Pro": {
       "arena_text": 1492.87,
       "arena_webdev": 1625.36,
-      "arena_agent": 0.0017,
+      "arena_agent": 0.0018,
       "published": "2026-11-22"
     },
     "MiniMax-M3": {
       "arena_text": 1426.25,
       "arena_webdev": 1484.04,
-      "arena_agent": -0.1306,
+      "arena_agent": -0.134,
       "published": "2026-11-22"
     },
     "MiniMax-M3.1-Flash": {
       "arena_text": null,
       "arena_webdev": 1583.98,
-      "arena_agent": -0.051,
+      "arena_agent": -0.0534,
       "published": "2026-12-08"
     },
     "MiniMax-M4": {
       "arena_text": null,
       "arena_webdev": null,
-      "arena_agent": 0.1261,
-      "published": "2026-12-08"
+      "arena_agent": 0.1046,
+      "published": "2026-12-09"
     },
     "Mistral Large 4": {
       "arena_text": 1413.67,
       "arena_webdev": 1569.45,
-      "arena_agent": -0.0882,
+      "arena_agent": -0.0884,
       "published": "2026-11-22"
     },
     "Muse Ember 1.1 (Max)": {
       "arena_text": null,
       "arena_webdev": 1641.85,
-      "arena_agent": null,
+      "arena_agent": 0.0267,
       "published": "2026-12-08"
     },
     "Muse Spark 1.3 (Max)": {
       "arena_text": 1492.9,
       "arena_webdev": 1651.09,
-      "arena_agent": 0.0115,
+      "arena_agent": 0.0106,
       "published": "2026-11-22"
     },
     "Qwen3.8-Max": {
       "arena_text": 1484.91,
       "arena_webdev": 1670.57,
-      "arena_agent": -0.0097,
+      "arena_agent": -0.0117,
       "published": "2026-11-22"
     },
     "Qwen4-35B-A3B": {
       "arena_text": null,
       "arena_webdev": 1563.45,
-      "arena_agent": -0.0143,
+      "arena_agent": -0.0149,
       "published": "2026-12-08"
     },
     "Qwen4-Max (xHigh)": {
       "arena_text": null,
       "arena_webdev": 1743.92,
-      "arena_agent": 0.0734,
+      "arena_agent": 0.0573,
       "published": "2026-12-08"
     },
     "Step 5 Preview": {
       "arena_text": 1443.8,
       "arena_webdev": null,
-      "arena_agent": -0.058,
+      "arena_agent": -0.062,
       "published": "2026-11-22"
     },
     "Step 5 Preview (High)": {
