@@ -1,7 +1,7 @@
 {
   "source": "aa",
-  "fetched_at": "2026-12-09T09:28:54.714Z",
-  "total": 783,
+  "fetched_at": "2026-12-11T13:33:23.337Z",
+  "total": 792,
   "frontier": {
     "aa_intelligence": 65
   },
@@ -19,7 +19,7 @@
     "claude-haiku-5-5": {
       "name": "Claude Haiku 5.5 (Max)",
       "aa_intelligence": 37,
-      "index_cost_usd": 339.47
+      "index_cost_usd": 1256.6
     },
     "claude-opus-5": {
       "name": "Claude Opus 5 (Max)",
@@ -94,17 +94,17 @@
     "gpt-5-6-luna": {
       "name": "GPT-5.6 Luna (Max)",
       "aa_intelligence": 24,
-      "index_cost_usd": 334.35
+      "index_cost_usd": 345.56
     },
     "gpt-5-6-terra": {
       "name": "GPT-5.6 Terra (Max)",
       "aa_intelligence": 32,
-      "index_cost_usd": 3250.14
+      "index_cost_usd": 3366.83
     },
     "gpt-6-1-sol": {
       "name": "GPT-6.1 Sol (Max)",
       "aa_intelligence": 55,
-      "index_cost_usd": 1123.97
+      "index_cost_usd": 1237.96
     },
     "gpt-6-1-terra": {
       "name": "GPT-6.1 Terra (Max)",
@@ -124,27 +124,27 @@
     "gpt-6-astra": {
       "name": "GPT-6 Astra (Max)",
       "aa_intelligence": 57,
-      "index_cost_usd": 5661.18
+      "index_cost_usd": 6167.37
     },
     "gpt-6-luna": {
       "name": "GPT-6 Luna (Max)",
       "aa_intelligence": 28,
-      "index_cost_usd": 136.06
+      "index_cost_usd": 165.93
     },
     "gpt-6-sol": {
       "name": "GPT-6 Sol (Max)",
       "aa_intelligence": 44,
-      "index_cost_usd": 1930.4
+      "index_cost_usd": 2370.43
     },
     "grok-4-6-xhigh": {
       "name": "Grok 4.6 (Xhigh)",
       "aa_intelligence": 31,
-      "index_cost_usd": 3391.75
+      "index_cost_usd": 4187.47
     },
     "grok-4-7": {
       "name": "Grok 4.7 (Xhigh)",
       "aa_intelligence": 35,
-      "index_cost_usd": 5905.5
+      "index_cost_usd": 8743.93
     },
     "kimi-k3-1-pro": {
       "name": "Kimi K3.1 Pro",

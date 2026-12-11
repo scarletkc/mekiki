@@ -258,6 +258,7 @@
       "sources": {
         "modelsdev": "minimax/MiniMax-M4",
         "aa": "minimax-m4",
+        "arena_webdev": "MiniMax-M4",
         "arena_agent": "MiniMax-M4",
         "livebench": "minimax-m4"
       }
