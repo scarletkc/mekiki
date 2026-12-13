@@ -1,6 +1,6 @@
 {
   "source": "livebench",
-  "fetched_at": "2026-12-12T13:34:43.186Z",
+  "fetched_at": "2026-12-13T11:32:06.316Z",
   "total": 47,
   "edition": "2026-11-06",
   "frontier": {
@@ -69,6 +69,9 @@
     },
     "gpt-6.2-sol": {
       "livebench": 85.45
+    },
+    "gpt-6.3-astra": {
+      "livebench": 87.79
     },
     "grok-4.6": {
       "livebench": 76.21

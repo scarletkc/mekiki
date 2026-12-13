@@ -1,7 +1,7 @@
 {
   "source": "modelsdev",
-  "fetched_at": "2026-12-09T09:28:54.710Z",
-  "total": 10039,
+  "fetched_at": "2026-12-13T11:32:06.251Z",
+  "total": 10098,
   "frontier": {},
   "models": {
     "alibaba/qwen3.8-max": {
@@ -658,6 +658,26 @@
           "text",
           "image",
           "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    },
+    "openai/gpt-6.3-astra": {
+      "name": "GPT-6.3 Astra",
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "context": 1050000,
+      "release_date": "2026-12-11",
+      "open_weights": false,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
         ],
         "output": [
           "text"

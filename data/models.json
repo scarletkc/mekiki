@@ -415,6 +415,17 @@
       }
     },
     {
+      "id": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "sources": {
+        "modelsdev": "openai/gpt-6.3-astra",
+        "aa": "gpt-6-3-astra",
+        "arena_agent": "GPT-6.3 Astra (Max)",
+        "livebench": "gpt-6.3-astra"
+      }
+    },
+    {
       "id": "stepfun/step-5-preview",
       "name": "Step 5 Preview",
       "vendor": "StepFun",

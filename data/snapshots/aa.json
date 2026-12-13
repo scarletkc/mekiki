@@ -1,7 +1,7 @@
 {
   "source": "aa",
-  "fetched_at": "2026-12-11T13:33:23.337Z",
-  "total": 792,
+  "fetched_at": "2026-12-13T11:32:06.261Z",
+  "total": 800,
   "frontier": {
     "aa_intelligence": 65
   },
@@ -120,6 +120,11 @@
       "name": "GPT-6.2 Sol (Max)",
       "aa_intelligence": 57,
       "index_cost_usd": 1108.28
+    },
+    "gpt-6-3-astra": {
+      "name": "GPT-6.3 Astra (Max)",
+      "aa_intelligence": 64,
+      "index_cost_usd": 5799.8
     },
     "gpt-6-astra": {
       "name": "GPT-6 Astra (Max)",
