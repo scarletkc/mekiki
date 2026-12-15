@@ -1,7 +1,7 @@
 {
   "source": "modelsdev",
-  "fetched_at": "2026-12-13T11:32:06.251Z",
-  "total": 10098,
+  "fetched_at": "2026-12-15T18:11:24.799Z",
+  "total": 10156,
   "frontier": {},
   "models": {
     "alibaba/qwen3.8-max": {
@@ -178,12 +178,12 @@
       }
     },
     "deepseek/deepseek-flash": {
-      "name": "DeepSeek V4.1 Flash 1017",
+      "name": "DeepSeek V4.1 Flash 1214",
       "input": 0.15,
       "output": 0.6,
       "cache_read": 0.003,
       "context": 1048576,
-      "release_date": "2026-10-17",
+      "release_date": "2026-12-14",
       "open_weights": true,
       "modalities": {
         "input": [
@@ -429,7 +429,8 @@
       "modalities": {
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
