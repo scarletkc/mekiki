@@ -183,7 +183,7 @@
       "sources": {
         "modelsdev": "google/gemini-4-hydrogen",
         "aa": "gemini-4-hydrogen",
-        "arena_text": "Gemini 4 Hydrogen (High)",
+        "arena_text": "Gemini 4 Hydrogen (xHigh)",
         "arena_webdev": "Gemini 4 Hydrogen (xHigh)",
         "arena_agent": "Gemini 4 Hydrogen (xHigh)",
         "livebench": "gemini-4-hydrogen"
@@ -196,7 +196,7 @@
       "sources": {
         "modelsdev": "google/gemini-4-neon",
         "aa": "gemini-4-neon",
-        "arena_text": "Gemini 4 Neon (High)",
+        "arena_text": "Gemini 4 Neon (xHigh)",
         "arena_webdev": "Gemini 4 Neon (xHigh)",
         "arena_agent": "Gemini 4 Neon (xHigh)",
         "livebench": "gemini-4-neon"
@@ -258,6 +258,7 @@
       "sources": {
         "modelsdev": "minimax/MiniMax-M4",
         "aa": "minimax-m4",
+        "arena_text": "MiniMax-M4",
         "arena_webdev": "MiniMax-M4",
         "arena_agent": "MiniMax-M4",
         "livebench": "minimax-m4"
@@ -421,6 +422,7 @@
       "sources": {
         "modelsdev": "openai/gpt-6.3-astra",
         "aa": "gpt-6-3-astra",
+        "arena_text": "GPT-6.3 Astra (Max)",
         "arena_webdev": "GPT-6.3 Astra (Max)",
         "arena_agent": "GPT-6.3 Astra (Max)",
         "livebench": "gpt-6.3-astra"
