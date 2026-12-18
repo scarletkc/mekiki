@@ -9,8 +9,7 @@
         "aa": "qwen3-8-max",
         "arena_text": "Qwen3.8-Max",
         "arena_webdev": "Qwen3.8-Max (0902)",
-        "arena_agent": "Qwen3.8-Max",
-        "livebench": "qwen3.8-max"
+        "arena_agent": "Qwen3.8-Max"
       }
     },
     {
@@ -46,8 +45,7 @@
         "aa": "claude-fable-5-1",
         "arena_text": "Claude Fable 5.1 (Max)",
         "arena_webdev": "Claude Fable 5.1 (Max)",
-        "arena_agent": "Claude Fable 5.1 (Max)",
-        "livebench": "claude-fable-5.1"
+        "arena_agent": "Claude Fable 5.1 (Max)"
       }
     },
     {
@@ -146,8 +144,7 @@
         "aa": "gemini-3-8-flash",
         "arena_text": "Gemini 3.8 Flash (High)",
         "arena_webdev": "Gemini 3.8 Flash (High)",
-        "arena_agent": "Gemini 3.8 Flash (High)",
-        "livebench": "gemini-3.8-flash"
+        "arena_agent": "Gemini 3.8 Flash (High)"
       }
     },
     {
@@ -159,8 +156,7 @@
         "aa": "gemini-4-argon",
         "arena_text": "Gemini 4 Argon (High)",
         "arena_webdev": "Gemini 4 Argon (High)",
-        "arena_agent": "Gemini 4 Argon (High)",
-        "livebench": "gemini-4-argon"
+        "arena_agent": "Gemini 4 Argon (High)"
       }
     },
     {
@@ -273,8 +269,7 @@
         "aa": "mistral-large-4",
         "arena_text": "Mistral Large 4",
         "arena_webdev": "Mistral Large 4",
-        "arena_agent": "Mistral Large 4",
-        "livebench": "mistral-large-4"
+        "arena_agent": "Mistral Large 4"
       }
     },
     {
@@ -286,8 +281,7 @@
         "aa": "kimi-k3-low",
         "arena_text": "Kimi K3 (Max)",
         "arena_webdev": "Kimi K3 (Max)",
-        "arena_agent": "Kimi K3 (Max)",
-        "livebench": "kimi-k3"
+        "arena_agent": "Kimi K3 (Max)"
       }
     },
     {
@@ -321,8 +315,7 @@
         "modelsdev": "openai/gpt-5.6-terra",
         "aa": "gpt-5-6-terra",
         "arena_text": "GPT-5.6 Terra (xHigh)",
-        "arena_agent": "GPT-5.6 Terra (xHigh)",
-        "livebench": "gpt-5.6-terra"
+        "arena_agent": "GPT-5.6 Terra (xHigh)"
       }
     },
     {
@@ -334,8 +327,7 @@
         "aa": "gpt-6-astra",
         "arena_text": "GPT-6 Astra (Max)",
         "arena_webdev": "GPT-6 Astra (Max)",
-        "arena_agent": "GPT-6 Astra (Max)",
-        "livebench": "gpt-6-astra"
+        "arena_agent": "GPT-6 Astra (Max)"
       }
     },
     {
@@ -372,8 +364,7 @@
         "aa": "gpt-6-1-sol",
         "arena_text": "GPT-6.1 Sol (Max)",
         "arena_webdev": "GPT-6.1 Sol (Max)",
-        "arena_agent": "GPT-6.1 Sol (Max)",
-        "livebench": "gpt-6.1-sol"
+        "arena_agent": "GPT-6.1 Sol (Max)"
       }
     },
     {
@@ -398,8 +389,7 @@
         "aa": "gpt-6-2-astra",
         "arena_text": "GPT-6.2 Astra (Max)",
         "arena_webdev": "GPT-6.2 Astra (Max)",
-        "arena_agent": "GPT-6.2 Astra (Max)",
-        "livebench": "gpt-6.2-astra"
+        "arena_agent": "GPT-6.2 Astra (Max)"
       }
     },
     {
@@ -437,8 +427,7 @@
         "aa": "step-5-preview",
         "arena_text": "Step 5 Preview",
         "arena_webdev": "Step 5 Preview (High)",
-        "arena_agent": "Step 5 Preview",
-        "livebench": "step-5-preview"
+        "arena_agent": "Step 5 Preview"
       }
     },
     {
@@ -450,8 +439,7 @@
         "aa": "grok-4-6-xhigh",
         "arena_text": "Grok 4.6 (High)",
         "arena_webdev": "Grok 4.6 (High)",
-        "arena_agent": "Grok 4.6 (xHigh)",
-        "livebench": "grok-4.6"
+        "arena_agent": "Grok 4.6 (xHigh)"
       }
     },
     {
