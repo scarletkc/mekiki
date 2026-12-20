@@ -1,7 +1,7 @@
 {
   "source": "modelsdev",
-  "fetched_at": "2026-12-19T03:45:53.598Z",
-  "total": 10281,
+  "fetched_at": "2026-12-20T03:32:48.293Z",
+  "total": 10348,
   "frontier": {},
   "models": {
     "alibaba/qwen3.8-max": {
@@ -206,6 +206,27 @@
       "cache_read": 0.15,
       "context": 1048576,
       "release_date": "2026-11-18",
+      "open_weights": false,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    },
+    "google/gemini-helium": {
+      "name": "Gemini Helium",
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.075,
+      "context": 1048576,
+      "release_date": "2026-12-18",
       "open_weights": false,
       "modalities": {
         "input": [

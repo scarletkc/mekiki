@@ -116,6 +116,19 @@
       }
     },
     {
+      "id": "google/gemini-helium",
+      "name": "Gemini Helium",
+      "vendor": "Google",
+      "sources": {
+        "modelsdev": "google/gemini-helium",
+        "aa": "gemini-helium",
+        "arena_text": "Gemini Helium (xHigh)",
+        "arena_webdev": "Gemini Helium (xHigh)",
+        "arena_agent": "Gemini Helium (xHigh)",
+        "livebench": "gemini-helium"
+      }
+    },
+    {
       "id": "meta/muse-ember-1.1",
       "name": "Muse Ember 1.1",
       "vendor": "Meta",

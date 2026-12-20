@@ -1,6 +1,6 @@
 {
   "source": "aa",
-  "fetched_at": "2026-12-19T03:45:53.603Z",
+  "fetched_at": "2026-12-20T03:32:48.297Z",
   "total": 812,
   "frontier": {
     "aa_intelligence": 62
@@ -45,6 +45,11 @@
       "name": "Gemini 4 Neon (Xhigh)",
       "aa_intelligence": 59,
       "index_cost_usd": 7688.96
+    },
+    "gemini-helium": {
+      "name": "Gemini Helium (Xhigh)",
+      "aa_intelligence": 55,
+      "index_cost_usd": 4271.67
     },
     "glm-5-3-flash": {
       "name": "GLM-5.3-Flash (Max)",
