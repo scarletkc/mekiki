@@ -1,9 +1,9 @@
 {
   "source": "aa",
-  "fetched_at": "2026-12-20T03:32:48.297Z",
-  "total": 812,
+  "fetched_at": "2026-12-22T05:26:29.394Z",
+  "total": 827,
   "frontier": {
-    "aa_intelligence": 62
+    "aa_intelligence": 65
   },
   "models": {
     "claude-fable-5-2": {
@@ -87,7 +87,7 @@
       "index_cost_usd": 9627.85
     },
     "kimi-k3-1-pro": {
-      "name": "Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro (Max)",
       "aa_intelligence": 43,
       "index_cost_usd": 3188.72
     },
