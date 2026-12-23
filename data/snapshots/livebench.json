@@ -1,13 +1,13 @@
 {
   "source": "livebench",
-  "fetched_at": "2026-12-22T05:26:29.400Z",
-  "total": 36,
+  "fetched_at": "2026-12-23T04:41:36.722Z",
+  "total": 37,
   "edition": "2026-12-16",
   "frontier": {
     "livebench": 89.73
   },
   "floor": {
-    "livebench": 74.41
+    "livebench": 73.95
   },
   "models": {
     "claude-fable-5.2": {
@@ -21,6 +21,9 @@
     },
     "claude-sonnet-5.5": {
       "livebench": 81.88
+    },
+    "claude-sonnet-5.6": {
+      "livebench": 83.97
     },
     "deepseek-v4.1-flash-1017": {
       "livebench": 79.04
