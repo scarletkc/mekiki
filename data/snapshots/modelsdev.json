@@ -1,7 +1,7 @@
 {
   "source": "modelsdev",
-  "fetched_at": "2026-12-23T04:41:36.693Z",
-  "total": 10768,
+  "fetched_at": "2026-12-24T04:47:31.991Z",
+  "total": 10781,
   "frontier": {},
   "models": {
     "alibaba/qwen3.8-max": {
@@ -108,6 +108,25 @@
       "cache_read": 0.2,
       "context": 1000000,
       "release_date": "2026-09-22",
+      "open_weights": false,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    },
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2,
+      "context": 1000000,
+      "release_date": "2026-12-21",
       "open_weights": false,
       "modalities": {
         "input": [
@@ -481,7 +500,7 @@
       "cache_read": 0.26,
       "context": 1000000,
       "release_date": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "modalities": {
         "input": [
           "text",

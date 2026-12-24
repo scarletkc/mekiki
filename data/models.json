@@ -64,6 +64,18 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "vendor": "Anthropic",
+      "sources": {
+        "modelsdev": "anthropic/claude-opus-5-6",
+        "aa": "claude-opus-5-6",
+        "arena_webdev": "Claude Opus 5.6 (High)",
+        "arena_agent": "Claude Opus 5.6 (High)",
+        "livebench": "claude-opus-5.6"
+      }
+    },
+    {
       "id": "anthropic/claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
