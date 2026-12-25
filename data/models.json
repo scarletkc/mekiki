@@ -70,6 +70,7 @@
       "sources": {
         "modelsdev": "anthropic/claude-opus-5-6",
         "aa": "claude-opus-5-6",
+        "arena_text": "Claude Opus 5.6 (Medium)",
         "arena_webdev": "Claude Opus 5.6 (High)",
         "arena_agent": "Claude Opus 5.6 (High)",
         "livebench": "claude-opus-5.6"
@@ -95,6 +96,7 @@
       "sources": {
         "modelsdev": "anthropic/claude-sonnet-5-6",
         "aa": "claude-sonnet-5-6",
+        "arena_text": "Claude Sonnet 5.6 (Medium)",
         "arena_agent": "Claude Sonnet 5.6 (Max)",
         "livebench": "claude-sonnet-5.6"
       }
