@@ -204,6 +204,18 @@
       }
     },
     {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "vendor": "Moonshot AI",
+      "sources": {
+        "modelsdev": "moonshotai/kimi-k3.2-flash",
+        "aa": "kimi-k3-2-flash",
+        "arena_text": "Kimi K3.2 Flash (Max)",
+        "arena_webdev": "Kimi K3.2 Flash (Max)",
+        "arena_agent": "Kimi K3.2 Flash (Max)"
+      }
+    },
+    {
       "id": "openai/gpt-6-luna",
       "name": "GPT-6 Luna",
       "vendor": "OpenAI",

@@ -1,7 +1,7 @@
 {
   "source": "aa",
-  "fetched_at": "2026-12-27T04:09:43.567Z",
-  "total": 828,
+  "fetched_at": "2026-12-29T05:50:10.394Z",
+  "total": 834,
   "frontier": {
     "aa_intelligence": 65
   },
@@ -100,6 +100,11 @@
       "name": "Kimi K3.1 Pro (Max)",
       "aa_intelligence": 43,
       "index_cost_usd": 3161.84
+    },
+    "kimi-k3-2-flash": {
+      "name": "Kimi K3.2 Flash (Max)",
+      "aa_intelligence": 44,
+      "index_cost_usd": 996.39
     },
     "mimo-v2-6-pro": {
       "name": "MiMo-V2.6-Pro",
