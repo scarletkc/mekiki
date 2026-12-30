@@ -1,13 +1,13 @@
 {
   "source": "livebench",
-  "fetched_at": "2026-12-24T04:47:32.031Z",
-  "total": 37,
+  "fetched_at": "2026-12-30T04:50:36.154Z",
+  "total": 38,
   "edition": "2026-12-16",
   "frontier": {
     "livebench": 89.73
   },
   "floor": {
-    "livebench": 73.95
+    "livebench": 74.36
   },
   "models": {
     "claude-fable-5.2": {
@@ -66,6 +66,9 @@
     },
     "kimi-k3.1-pro": {
       "livebench": 80.48
+    },
+    "kimi-k3.2-flash": {
+      "livebench": 81.42
     },
     "mimo-v2.6-pro": {
       "livebench": 77.14

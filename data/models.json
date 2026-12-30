@@ -71,7 +71,7 @@
         "modelsdev": "anthropic/claude-opus-5-6",
         "aa": "claude-opus-5-6",
         "arena_text": "Claude Opus 5.6 (Medium)",
-        "arena_webdev": "Claude Opus 5.6 (High)",
+        "arena_webdev": "Claude Opus 5.6 (Max)",
         "arena_agent": "Claude Opus 5.6 (High)",
         "livebench": "claude-opus-5.6"
       }
@@ -212,7 +212,8 @@
         "aa": "kimi-k3-2-flash",
         "arena_text": "Kimi K3.2 Flash (Max)",
         "arena_webdev": "Kimi K3.2 Flash (Max)",
-        "arena_agent": "Kimi K3.2 Flash (Max)"
+        "arena_agent": "Kimi K3.2 Flash (Max)",
+        "livebench": "kimi-k3.2-flash"
       }
     },
     {
