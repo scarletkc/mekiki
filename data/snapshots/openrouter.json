@@ -1,142 +1,136 @@
 {
   "source": "openrouter",
-  "fetched_at": "2027-01-01T05:15:27.229Z",
-  "total": 63,
-  "edition": "2026-12-25/2026-12-31",
-  "as_of": "2027-01-01T05:15:26.847Z",
+  "fetched_at": "2027-01-02T04:45:03.335Z",
+  "total": 61,
+  "edition": "2026-12-26/2027-01-01",
+  "as_of": "2027-01-02T04:45:03.084Z",
   "frontier": {},
   "models": {
     "anthropic/claude-fable-5-2": {
       "permaslug": "anthropic/claude-fable-5.2-20261109",
-      "tokens": 322565578586,
-      "days": 4,
+      "tokens": 253495392387,
+      "days": 3,
       "rank": null
     },
     "anthropic/claude-haiku-5-5": {
       "permaslug": "anthropic/claude-haiku-5.5-20261007",
-      "tokens": 2684152164314,
+      "tokens": 2653333285136,
       "days": 7,
-      "rank": 16
+      "rank": 17
     },
     "anthropic/claude-opus-5-5": {
       "permaslug": "anthropic/claude-opus-5.5-20260921",
-      "tokens": 4027023883474,
+      "tokens": 4055567809287,
       "days": 7,
       "rank": 11
     },
     "anthropic/claude-opus-5-6": {
       "permaslug": "anthropic/claude-opus-5.6-20261221",
-      "tokens": 1640806721362,
+      "tokens": 1691417180320,
       "days": 7,
       "rank": 25
     },
     "anthropic/claude-sonnet-5-5": {
       "permaslug": "anthropic/claude-sonnet-5.5-20260928",
-      "tokens": 1540101266188,
+      "tokens": 1738589399882,
       "days": 7,
-      "rank": 26
+      "rank": 24
     },
     "anthropic/claude-sonnet-5-6": {
       "permaslug": "anthropic/claude-sonnet-5.6-20261221",
-      "tokens": 1209059109284,
+      "tokens": 1226620172993,
       "days": 7,
       "rank": 33
     },
     "deepseek/deepseek-flash": {
       "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
-      "tokens": 26214310886113,
+      "tokens": 25969420021680,
       "days": 7,
       "rank": 2
     },
     "google/gemini-4-carbon": {
       "permaslug": "google/gemini-4-carbon-20261110",
-      "tokens": 347625677978,
+      "tokens": 335361425335,
       "days": 4,
       "rank": null
     },
     "google/gemini-4-neon": {
       "permaslug": "google/gemini-4-neon-20261118",
-      "tokens": 2628672159743,
+      "tokens": 2550418540225,
       "days": 7,
-      "rank": 17
+      "rank": 18
     },
     "google/gemini-helium": {
       "permaslug": "google/gemini-helium-20261218",
-      "tokens": 598997074567,
+      "tokens": 582745427772,
       "days": 7,
-      "rank": 42
+      "rank": 43
     },
     "meta/muse-ember-1.1": {
       "permaslug": "meta/muse-ember-1.1-20261208",
-      "tokens": 5217432311253,
-      "days": 7,
-      "rank": 9
-    },
-    "minimax/MiniMax-M4": {
-      "permaslug": "minimax/minimax-m4-20261203",
-      "tokens": 4893268370328,
+      "tokens": 4892236796834,
       "days": 7,
       "rank": 10
     },
+    "minimax/MiniMax-M4": {
+      "permaslug": "minimax/minimax-m4-20261203",
+      "tokens": 5317829469366,
+      "days": 7,
+      "rank": 9
+    },
     "moonshotai/kimi-k3.1-pro": {
       "permaslug": "moonshotai/kimi-k3.1-pro-20261023",
-      "tokens": 5698309930091,
+      "tokens": 5637455505467,
       "days": 7,
       "rank": 8
     },
     "moonshotai/kimi-k3.2-flash": {
       "permaslug": "moonshotai/kimi-k3.2-flash-20261221",
-      "tokens": 3094266921258,
-      "days": 6,
-      "rank": null
+      "tokens": 3778819241227,
+      "days": 7,
+      "rank": 12
     },
     "openai/gpt-6-luna": {
       "permaslug": "openai/gpt-6-luna-20260922",
-      "tokens": 6991279786811,
+      "tokens": 6756306356274,
       "days": 7,
-      "rank": 5
+      "rank": 6
     },
     "openai/gpt-6.1-terra": {
       "permaslug": "openai/gpt-6.1-terra-20261026",
-      "tokens": 705115380368,
-      "days": 7,
-      "rank": 37
+      "tokens": 626943984102,
+      "days": 6,
+      "rank": null
     },
     "openai/gpt-6.2-sol": {
       "permaslug": "openai/gpt-6.2-sol-20261117",
-      "tokens": 1345432475533,
-      "days": 7,
-      "rank": 29
-    },
-    "openai/gpt-6.3-astra": {
-      "permaslug": "openai/gpt-6.3-astra-20261211",
-      "tokens": 1261159194694,
+      "tokens": 1294654163101,
       "days": 7,
       "rank": 31
     },
-    "xai/grok-4.7": {
-      "permaslug": "x-ai/grok-4.7-20260916",
-      "tokens": 59974329979,
-      "days": 1,
-      "rank": null
+    "openai/gpt-6.3-astra": {
+      "permaslug": "openai/gpt-6.3-astra-20261211",
+      "tokens": 1361879897108,
+      "days": 7,
+      "rank": 29
     },
     "xiaomi/mimo-v2.6-pro": {
       "permaslug": "xiaomi/mimo-v2.6-pro-20260921",
-      "tokens": 574365824049,
+      "tokens": 560058816134,
       "days": 6,
       "rank": null
     },
     "zai/glm-5.3-flash": {
       "permaslug": "z-ai/glm-5.3-flash-20260826",
-      "tokens": 6708074489779,
+      "tokens": 6624688053098,
       "days": 7,
       "rank": 7
     },
     "zai/glm-5.4": {
       "permaslug": "z-ai/glm-5.4-20261202",
-      "tokens": 910343580970,
+      "tokens": 846104681739,
       "days": 7,
-      "rank": 34
+      "rank": 35
     }
   }
 }
